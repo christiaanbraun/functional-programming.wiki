@@ -1,5 +1,4 @@
-<h1>De eerste week!</h1>
-Het is lang geleden dat ik zo vaak op school ben geweest. Ondanks we in de gang zitten en mn rug het nu al begeeft vind ik het fijn om op locatie les te hebben.
+*Het is lang geleden dat ik zo vaak op school ben geweest. Ondanks we in de gang zitten en mn rug het nu al begeeft vind ik het fijn om op locatie les te hebben.*
 
 <h2>Dag 1</h2>
 Deze dag was meer een introductie voor dit vak en de aankomende vakken. We zijn aan de slag gegaan met het maken van een dataset. Deze data set moest vervolgens opgeschoont worden dus hier heb ik me volledig op gestord. Na een aantal uren struggelen met het JSON bestand kreeg ik echter te horen dat het niet de bedoeling was om het handmatig te doen. Morgen gaan we aan de slag met het schrijven van scripts die het voor ons gaan doen.
