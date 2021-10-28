@@ -7,5 +7,5 @@ Het is niet de eerste keer dat ik een wiki zal schrijven. Het maken van simpele 
 ```
 Naast externe links is het ook mogelijk om te verwijzen naar pagina's binnen je eigen wiki, dat gaat als volgt.
 ```
-[tekst voor de link](docs/home)
+[tekst voor de link](docs/home.md)
 ```
