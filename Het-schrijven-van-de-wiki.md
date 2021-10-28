@@ -5,4 +5,7 @@ Het is niet de eerste keer dat ik een wiki zal schrijven. Het maken van simpele 
 ```
 [De tekst van de link gaat in blokhaken](de url gaat in normale haken)
 ```
-Naast externe links is het ook mogelijk om te verwijzen naar pagina's binnen je eigen wiki, dat gaat als volgt: [tekst voor de link]
+Naast externe links is het ook mogelijk om te verwijzen naar pagina's binnen je eigen wiki, dat gaat als volgt.
+```
+[tekst voor de link](docs/home)
+```
