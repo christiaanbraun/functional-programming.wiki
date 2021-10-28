@@ -1,4 +1,7 @@
-## De opdracht
+## Concept
+
+- [De opdracht](opdracht.md)
+- [Mijn idee](idee.md)
 
 ## Research
 
@@ -8,5 +11,4 @@
 
 ## Logboek
 
-- [Week 1](https://github.com/christiaanbraun/functional-programming/wiki/Week-1)
-
+- [Week 1](week1.md)

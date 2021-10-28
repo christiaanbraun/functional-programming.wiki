@@ -1,0 +1,2 @@
+Het idee achter de opdracht is dat we leren omgaan met ruwe vunzige data direct van het internet. Deze datasets kunnen immens zijn en dan is het geen optie om ieder foutje er zelf uit te gaan vissen. Onze grote vriend JavaScript kan hierbij als rots in de branding fungeren. Hier nog een schets van wat er gaat gebereuren want visualisaties zijn cool en het blok heet nou eenmaal zo.
+![Overzicht van de opdracht](resources/opdracht.png)
