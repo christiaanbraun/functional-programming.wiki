@@ -4,4 +4,4 @@
 <p>It's going to be fun fun fun fun fun fun!</p>
 </div>
 
-<img src="./resources/banana.gif" style="float: right;">
+<img src="./resources/banana.gif" style="float: right; width: 200px;">
