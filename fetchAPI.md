@@ -1,0 +1,1 @@
+De Fetch API biedt de mogelijkheid om resources van het internet te plukken. 
