@@ -5,11 +5,19 @@
 
 ## Research
 
-- [Fetch()](https://github.com/christiaanbraun/functional-programming/wiki/Fetch)
+- [Functional Programming](https://github.com/christiaanbraun/functional-programming/wiki/Functional-Programming)
+- [Asynchronous functions](https://github.com/christiaanbraun/functional-programming/wiki/)
 
 ## Data verzameling
 
+- [Fetch()](https://github.com/christiaanbraun/functional-programming/wiki/Fetch)
+
 ## Data opschoning
+
+- [Return](https://github.com/christiaanbraun/functional-programming/wiki/)
+- [parseInt](https://github.com/christiaanbraun/functional-programming/wiki/)
+- [.split()](https://github.com/christiaanbraun/functional-programming/wiki/)
+- [.sort()](https://github.com/christiaanbraun/functional-programming/wiki/)
 
 ## Logboek
 
