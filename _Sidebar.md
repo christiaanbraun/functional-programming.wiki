@@ -5,6 +5,8 @@
 
 ## Research
 
+- [FetchAPI en fetch()](https://github.com/christiaanbraun/functional-programming/wiki/fetchAPI)
+
 ## Data verzameling
 
 ## Data opschoning
