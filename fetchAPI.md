@@ -1,1 +1,1 @@
-De Fetch API biedt de mogelijkheid om resources van het internet te plukken. 
+De Fetch API biedt de mogelijkheid om delen van de HTTP pipeline, dingen als requests en responses, te bereiken en te manipuleren. Daarnaast geeft het toegang tot de globale `fetch()` method die gemakkelijk, logische manier biedt om async recourses the fetchen (Using Fetch - Web APIs | MDN, 2021).
