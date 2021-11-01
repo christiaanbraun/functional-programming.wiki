@@ -7,6 +7,7 @@
 
 - [Functional Programming](https://github.com/christiaanbraun/functional-programming/wiki/Functional-Programming)
 - [Asynchronous functions](https://github.com/christiaanbraun/functional-programming/wiki/)
+- [Promise]()
 
 ## Data verzameling
 
@@ -16,7 +17,7 @@
 
 - [Return](https://github.com/christiaanbraun/functional-programming/wiki/)
 - [parseInt](https://github.com/christiaanbraun/functional-programming/wiki/)
-- [.split()](https://github.com/christiaanbraun/functional-programming/wiki/)
+- [.map()](https://github.com/christiaanbraun/functional-programming/wiki/Map)
 - [.sort()](https://github.com/christiaanbraun/functional-programming/wiki/)
 
 ## Logboek
