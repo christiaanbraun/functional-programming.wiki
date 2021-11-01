@@ -12,13 +12,13 @@
 
 ## Data verzameling
 
-- [Fetch()](https://github.com/christiaanbraun/functional-programming/wiki/Fetch)
+- [Fetch()](<https://github.com/christiaanbraun/functional-programming/wiki/fetch()>)
 
 ## Data opschoning
 
 - [Return](https://github.com/christiaanbraun/functional-programming/wiki/Return)
 - [parseInt](https://github.com/christiaanbraun/functional-programming/wiki/parseInt)
-- [.map()](https://github.com/christiaanbraun/functional-programming/wiki/Map)
+- [.map()](<https://github.com/christiaanbraun/functional-programming/wiki/map()>)
 - [.sort()](https://github.com/christiaanbraun/functional-programming/wiki/)
 
 ## Logboek
