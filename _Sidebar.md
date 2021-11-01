@@ -26,4 +26,4 @@
 
 ## Bronnen
 
-- [Bronnenlijst](https://github.com/christiaanbraun/functional-programming/wiki/Bronnen)
+- [Bronnenlijst](https://github.com/christiaanbraun/functional-programming/wiki/Bronnenlijst)
