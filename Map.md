@@ -6,4 +6,4 @@ array.map((element) => { ... })
 
 ## In deze gevallen kan je beter geen map gebruiken:
 
-Omdat map een array aanmaakt is het soms beter om het niet te gebruiken. Wanneer je de gemaakte array niet gaat gebruiken is het beter om `forEach` of `for ... of` te gebruiken (MDN, 2021).
+Omdat map een array aanmaakt is het soms beter om het niet te gebruiken. Wanneer je de gemaakte array niet gaat gebruiken is het beter om `forEach` of `for ... of` te gebruiken (MDN, 2021b).
