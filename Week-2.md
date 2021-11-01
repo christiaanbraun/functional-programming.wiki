@@ -7,4 +7,3 @@ Op deze zonnige herfstdag ben ik heerlijk mijn week begonnen. Ik was zelfs een u
 - Verder onderzoek doen naar functional programming als geheel
 - Async functies onderzoeken en begrijpen
 - Code schrijven voor het transformeren van strings
--
