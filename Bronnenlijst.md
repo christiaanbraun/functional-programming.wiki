@@ -1,0 +1,5 @@
+MDN. (2021a, september 13). Array.prototype.map() - JavaScript | MDN. MDN Web Docs. Geraadpleegd op 1 november 2021, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map
+
+MDN. (2021b, oktober 13). Using Fetch - Web APIs | MDN. MDN Web Docs. Geraadpleegd op 30 oktober 2021, van https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+
+Quick, J. Q. [James Q.  Quick]. (2021, 5 januari). JavaScript Array Map Method Practice in 5 Minutes [Video]. YouTube. https://www.youtube.com/watch?v=G6J2kl1aVao
