@@ -8,6 +8,7 @@
 - [Functional Programming](https://github.com/christiaanbraun/functional-programming/wiki/Functional-Programming)
 - [Asynchronous functions](https://github.com/christiaanbraun/functional-programming/wiki/)
 - [Promise]()
+- [Waterfalling]()
 
 ## Data verzameling
 
@@ -15,8 +16,8 @@
 
 ## Data opschoning
 
-- [Return](https://github.com/christiaanbraun/functional-programming/wiki/)
-- [parseInt](https://github.com/christiaanbraun/functional-programming/wiki/)
+- [Return](https://github.com/christiaanbraun/functional-programming/wiki/Return)
+- [parseInt](https://github.com/christiaanbraun/functional-programming/wiki/parseInt)
 - [.map()](https://github.com/christiaanbraun/functional-programming/wiki/Map)
 - [.sort()](https://github.com/christiaanbraun/functional-programming/wiki/)
 
