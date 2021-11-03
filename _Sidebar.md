@@ -12,7 +12,7 @@
 ## Data verzameling
 
 - [Fetch()](<https://github.com/christiaanbraun/functional-programming/wiki/fetch()>)
-- [Promise]()
+- [Promise](https://github.com/christiaanbraun/functional-programming/wiki/Promise)
 -
 
 ## Data opschoning
