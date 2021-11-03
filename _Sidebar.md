@@ -14,7 +14,7 @@
 - [Async Await](https://github.com/christiaanbraun/functional-programming/wiki/Async-Await)
 - [XMLHttpRequest](https://github.com/christiaanbraun/functional-programming/wiki/XMLHttpRequest)
 
-- ### Data opschoning
+### Data opschoning
 
 - [Return](https://github.com/christiaanbraun/functional-programming/wiki/Return)
 - [parseInt](https://github.com/christiaanbraun/functional-programming/wiki/parseInt)
