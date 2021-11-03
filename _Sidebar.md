@@ -7,12 +7,13 @@
 
 - [Functional Programming](https://github.com/christiaanbraun/functional-programming/wiki/Functional-Programming)
 - [Asynchronous functions](https://github.com/christiaanbraun/functional-programming/wiki/)
-- [Promise]()
 - [Waterfalling]()
 
 ## Data verzameling
 
 - [Fetch()](<https://github.com/christiaanbraun/functional-programming/wiki/fetch()>)
+- [Promise]()
+-
 
 ## Data opschoning
 
