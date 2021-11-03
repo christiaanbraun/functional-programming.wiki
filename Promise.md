@@ -8,6 +8,6 @@ De `Promise` laat async methodes waardes terugsturen als ware het een sync metho
 
 <img src="./resources/promises.png" alt="An overview of how promises work"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"><p>Foto van: MDN Web Docs</p></a>
 
-#### Wat kan promise voor jou betekenen?
+### Wat kan promise voor jou betekenen?
 
 In mijn geval zou ik dus een promise aan kunnen maken met daarin het een request om de data op te halen. Vervolgens zou je chaining kunnen gebruiken om de opgehaald data te transformeren en op te schonen. Ik kies echter niet voor deze methode omdat `fetch()` al deze voordelen al meebrengt zonder dat ik een promise aan hoef te maken.
