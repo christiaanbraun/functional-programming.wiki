@@ -1,6 +1,6 @@
 ## Concept
 
-- [De opdracht](https://github.com/christiaanbraun/functional-programming/wiki/Opdracht)
+- [De opdracht](https://github.com/christiaanbraun/functional-programming/wiki/De-Opdracht)
 - [Mijn idee](https://github.com/christiaanbraun/functional-programming/wiki/Idee)
 
 ## Research
