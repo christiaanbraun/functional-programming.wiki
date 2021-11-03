@@ -13,14 +13,14 @@
 
 - [Fetch()](<https://github.com/christiaanbraun/functional-programming/wiki/fetch()>)
 - [Promise](https://github.com/christiaanbraun/functional-programming/wiki/Promise)
--
+- [Async Await](https://github.com/christiaanbraun/functional-programming/wiki/Async-Await)
+- [XMLHttpRequest](https://github.com/christiaanbraun/functional-programming/wiki/XMLHttpRequest)
 
 ## Data opschoning
 
 - [Return](https://github.com/christiaanbraun/functional-programming/wiki/Return)
 - [parseInt](https://github.com/christiaanbraun/functional-programming/wiki/parseInt)
 - [.map()](<https://github.com/christiaanbraun/functional-programming/wiki/map()>)
-- [.sort()](https://github.com/christiaanbraun/functional-programming/wiki/)
 
 ## Logboek
 
