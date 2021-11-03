@@ -6,8 +6,6 @@
 ## Research
 
 - [Functional Programming](https://github.com/christiaanbraun/functional-programming/wiki/Functional-Programming)
-- [Asynchronous functions](https://github.com/christiaanbraun/functional-programming/wiki/)
-- [Waterfalling]()
 
 ## Data verzameling
 
