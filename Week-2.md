@@ -7,3 +7,13 @@ Op deze zonnige herfstdag ben ik heerlijk mijn week begonnen. Ik was zelfs een u
 - Verder onderzoek doen naar functional programming als geheel
 - Async functies onderzoeken en begrijpen
 - Code schrijven voor het transformeren van strings
+
+### Dinsdag 2 november
+
+Na de interessante presentatie over async functies en het ophalen van data ging mijn werk een beetje stroef. Ik kreeg niet veel uit mn vingers en besloot om de missende dingen uit mn code en wiki om te zetten in issues. Hierna heb ik een project board aangemaakt waarin ik kan zien wat ik nog moet doen en wat ik al gedaan heb. In de middag ben ik even naar Robert toegelopen om te vragen hoe ik het beste verder kon. Hij heeft me goed opweg geholpen met het transformeren van mijn data.
+
+#### Morgen wil ik
+
+- Functional programming echt uitzoeken
+- Meer code schrijven voor het transformeren en opschoenen van mijn data
+- Peer reviews
