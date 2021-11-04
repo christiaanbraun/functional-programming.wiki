@@ -28,7 +28,7 @@ function notPure(){
 
 ### Function Composition
 
-Composition kan omschreven worden als het combineren van functies. Het maakt gebruik van pipelining om de output van een functie als input van een andere te gebruiken (Rex, 2017). Deze omschrijving totaal niet compleet omdat function composition binnen FP een heel breed begrip is. Het is op dit moment echter 7 uur voordat ik mijn opdracht moet inleveren dus ga ik mijn tijd hier nu niet aan besteden. Voor meer informatie over fucntion composition raad ik [dit](https://x-team.com/blog/functional-programming-composition-associativity/) artikel aan.
+Composition kan omschreven worden als het combineren van functies. Het maakt gebruik van pipelining om de output van een functie als input van een andere te gebruiken (Rex, 2017). Deze omschrijving totaal niet compleet omdat function composition binnen FP een heel breed begrip is. Het is op dit moment echter 7 uur voordat ik mijn opdracht moet inleveren dus ga ik mijn tijd hier nu niet aan besteden. Voor meer informatie over function composition raad ik [dit](https://x-team.com/blog/functional-programming-composition-associativity/) artikel aan.
 
 ### Shared states
 
