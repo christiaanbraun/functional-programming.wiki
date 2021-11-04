@@ -1,6 +1,6 @@
 Het `Promise` object geeft de status van een asynch operation weer. Dit kan een van de volgende statussen zijn:
 
-- pending: de initiele status, niet afgerond ook niet afgewezen
+- pending: de initiële status, niet afgerond ook niet afgewezen
 - fulfilled: succes, de operation is geslaagd
 - rejected: fail, er gaat ergens iets mis
 
