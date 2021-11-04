@@ -20,7 +20,7 @@ Na de interessante presentatie over async functies en het ophalen van data ging 
 
 ### Woensdag 3 november
 
-Ik kwam op school en opende mijn project board om te kijken wat er vandaag op de planning stond. Hieruit bleek dat ik aan de slag moest met mijn wiki en nog wat verder moest gaan met data transformatie. Ik wilde net beginnen toen de presenatie van de ochtend van start ging. Tijdens deze korte presenatie hebben we de opdracht gekregen om te gaan peer reviewen aan de hand van het beoordelingsformulier. Omdat ik nog niet helemaal klaar was voor een review wilde ik graag aan de slag gaan. In de ochtend heb ik een aantal principes van FP onderzocht en gedocumenteerd. Nadat ik klaar was (lees klaar mee) heb ik heerlijk getafeltennist met Jort. Na mn lunchpauze heb ik nog wat code geeschreven.
+Ik kwam op school en opende mijn project board om te kijken wat er vandaag op de planning stond. Hieruit bleek dat ik aan de slag moest met mijn wiki en nog wat verder moest gaan met data transformatie. Ik wilde net beginnen toen de presenatie van de ochtend van start ging. Tijdens deze korte presenatie hebben we de opdracht gekregen om te gaan peer reviewen aan de hand van het beoordelingsformulier. Omdat ik nog niet helemaal klaar was voor een review wilde ik graag aan de slag gaan. In de ochtend heb ik een aantal principes van FP onderzocht en gedocumenteerd. Nadat ik klaar was (lees klaar mee) heb ik heerlijk getafeltennist met Jort. Na mn lunchpauze heb ik nog wat code geeschreven. Het wilde alleen niet echt meer lukken omdat ik met mn hoofd al op de bank Ajax zat te kijken.
 
 #### Morgen wil ik
 
@@ -30,7 +30,7 @@ Ik kwam op school en opende mijn project board om te kijken wat er vandaag op de
 
 ### Donderdag 4 november
 
-De laatste loodjes... Ik ben begonnen met werken aan mijn wiki, functional programming is bijna af als het tijd is voor peer reviews. De feedback van Txai op mijn werk tot nu toe is [hier](https://github.com/christiaanbraun/functional-programming/issues/16) te vinden. Ik wilde graag nog wat code toevoegen maar merk dat ik nog veel mis aan de wiki. Na even te wikken en wegen ga ik toch voor het afmaken van mijn wiki.
+De laatste loodjes... Ik ben begonnen met werken aan mijn wiki, functional programming is bijna af als het tijd is voor peer reviews. De feedback van Txai op mijn werk tot nu toe is [hier](https://github.com/christiaanbraun/functional-programming/issues/16) te vinden. Ik wilde graag nog wat code toevoegen maar merk dat ik nog veel mis aan de wiki en nog geen readme heb. Eerst maar even de wiki en readme fixen en dan is er later misschien nog tijd voor code.
 
 #### Morgen wil ik
 
