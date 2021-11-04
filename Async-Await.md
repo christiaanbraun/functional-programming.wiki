@@ -1,4 +1,4 @@
-<img src="./resources/async.png" alt="Feeling like a time wizard whilst using Async" style="margin: 0 auto;">
+<img src="./resources/async.png" alt="Feeling like a time wizard whilst using Async" style="margin: auto;">
 
 Van: [me.me](https://me.me/i/me-after-chaining-4-async-operations-in-a-row-ona-cfcdab6a79524f1fb0da7bceea4d975d)
 
