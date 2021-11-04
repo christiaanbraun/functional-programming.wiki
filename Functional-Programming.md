@@ -33,3 +33,7 @@ Composition kan omschreven worden als het combineren van functies. Het maakt geb
 ### Shared states
 
 Shared state is een variabele of object die in een gedeelde scope of als property van een object tussen verschillende scopes wordt gebruikt. Bij functional programming wordt dit principe vermeden (Wilson, 2021).
+
+### Immutabiity
+
+### Side Effects
