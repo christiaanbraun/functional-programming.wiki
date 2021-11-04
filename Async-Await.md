@@ -6,7 +6,7 @@ Van: [me.me](https://me.me/i/me-after-chaining-4-async-operations-in-a-row-ona-c
 
 </div>
 
-<div align="right">
+<div align="left">
 
 Met `async` en `await` is het ook mogelijk om data op te halen, het lijkt eigenlijk best wel op de manieren die ik hiervoor beschreven heb. Je plaats in een async functie een call naar de gewenste url. Hierna laat je een variabele die call afwachten met await en klaar is kees.
 
