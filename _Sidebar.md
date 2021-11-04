@@ -24,7 +24,6 @@
 
 - [Week 1](https://github.com/christiaanbraun/functional-programming/wiki/Week-1)
 - [Week 2](https://github.com/christiaanbraun/functional-programming/wiki/Week-2)
-- [Reflectie](https://github.com/christiaanbraun/functional-programming/wiki/Reflectie)
 
 ## Bronnen
 

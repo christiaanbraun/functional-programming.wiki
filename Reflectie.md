@@ -1,2 +1,0 @@
-In de afgelopen twee weken heb ik absoluut veel geleerd, maar niet alles verliep op rolletjes. Ik ging goed en enthousiast van start. De eerste drie dagen ben ik vol doorgegaan in diezelfde trend, hierna sloeg echter het noodlot toe.
-Tijdens de twee dagen dat ik thuis gezeten heb ik de drive om door te gaan een beetje afgezakt. De maandag begon nog lekker met goed weer een een positieve mindset. Maar ik merkte dat ik niet veel uit mn vingers kreeg qua code en ben aan mn wiki begonnen. Ik denk dat ik een stuk meer had kunnen doen dan ik gedaan heb.
