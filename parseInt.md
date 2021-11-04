@@ -8,6 +8,6 @@ De `parseInt()` functie parset een string en maakt er een integer van.
 const turnIntoInt = '5'
 
 parseInt(turnIntoInt)
-
-console.log(turnIntoInt)
+ 
+console.log(turnIntoInt) // Output: 5
 ```
