@@ -4,7 +4,7 @@ De `parseInt()` functie parset een string en maakt er een integer van.
 
 #### Voorbeeld
 
-```
+```JS
 const turnIntoInt = '5'
 
 parseInt(turnIntoInt)

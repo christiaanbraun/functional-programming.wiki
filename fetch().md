@@ -4,7 +4,7 @@ De Fetch API biedt de mogelijkheid om delen van de HTTP pipeline, dingen als req
 
 Het gebruik is vrij simpel, in het volgende stukje code is te zien hoe een basic fetch request eruit ziet.
 
-```
+```JS
  fetch(/data.json)
     .then((response) => response.json())
     .then((data) => console.log(data))

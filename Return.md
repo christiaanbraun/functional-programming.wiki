@@ -2,6 +2,6 @@ Met `return` stop je een functie en kan je een waarde terug sturen naar hetgeen 
 
 ### Syntax
 
-```
+```JS
 return[expression]
 ```

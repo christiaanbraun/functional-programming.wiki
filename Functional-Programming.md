@@ -12,7 +12,7 @@ In een pure functie is de input als input gedelcareerd en zijn deze niet verborg
 
 #### Een voorbeeld
 
-```
+```JS
 /// Deze functie is puur
 Function Pure(a,b)
 {
