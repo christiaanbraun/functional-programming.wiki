@@ -1,6 +1,6 @@
 <div align="right">
 
-<img src="./resources/async.png" alt="Feeling like a time wizard whilst using Async">
+<img src="./resources/async.png" alt="Feeling like a time wizard whilst using Async" width="200px">
 
 <p style="display:inline;">
 
